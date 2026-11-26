@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in storedoc (Python SDK)
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a bug! Please fill out the details below.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal Python snippet or steps to reproduce (redact any API keys!).
+      placeholder: |
+        ```python
+        client = StoreDocClient(StoreDocConfig(...))
+        ```
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual behavior
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: sdk-version
+    attributes:
+      label: storedoc version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (Python version, Framework, OS)
+      placeholder: "Python 3.11, FastAPI, Ubuntu 24.04 / Windows 11"
+    validations:
+      required: true

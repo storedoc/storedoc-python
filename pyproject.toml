@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storedoc"
+version = "1.0.0"
+description = "Official StoreDoc SDK for Python, FastAPI, Django, Flask, and AI workflows"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "StoreDoc Team", email = "support@store-doc.com" }
+]
+keywords = ["storedoc", "s3", "storage", "cloud-storage", "sdk"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "httpx>=0.27,<1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/bhsorg/storedoc-python"
+Repository = "https://github.com/bhsorg/storedoc-python"
+
+[tool.setuptools.packages.find]
+where = ["src"]
